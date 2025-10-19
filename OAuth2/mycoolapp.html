@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+ <html>
+ <head>
+ <title>Access Granted</title>
+ </head>
+ <body>
+ <script>
+ const urlParams = new URLSearchParams(window.location.search);
+ const token = urlParams.get("token");
+
+ if (token === "abc123") {
+ document.write("✅ Welcome, user! Access granted via OAuth token.");
+ } else {
+ document.write("⛔ Access denied. Invalid or missing token.");
+ }
+ </script>
+ </body>
+ </html>

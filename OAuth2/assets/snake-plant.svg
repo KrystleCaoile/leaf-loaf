@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="snakeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#243828" />
+      <stop offset="100%" stop-color="#122018" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#snakeBg)" />
+  <path d="M140 276c22-74 10-158 56-216" stroke="#9ef0ba" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M174 276c18-82 40-156 88-206" stroke="#65d39d" stroke-width="12" stroke-linecap="round" fill="none" />
+  <path d="M118 276c12-66 0-140 40-188" stroke="#2f5f46" stroke-width="12" stroke-linecap="round" fill="none" />
+  <text x="24" y="66" fill="#f0fff6" font-family="'Inter', 'Segoe UI', sans-serif" font-weight="600" font-size="26">Snake Plant</text>
+  <text x="24" y="102" fill="#a4cfb5" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18">Architectural Air Filter</text>
+</svg>

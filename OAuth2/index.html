@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leaf & Loft - Houseplants Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">This experience requires JavaScript to run. Please enable it to continue.</div>
+    </noscript>
+
+    <header class="site-header" data-role="site-header">
+      <div class="wrapper header-inner">
+        <a class="brand" href="#/home" data-link data-nav="home">
+          <span class="logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M26 6c-8.5 1.1-15.5 8-15.5 16.5a2.5 2.5 0 0 0 2.5 2.5c7.8 0 11.5-10.4 13-19Z"></path>
+              <path d="M10.5 22.4c3.5-.8 8.4-5.7 9.4-11.2"></path>
+            </svg>
+          </span>
+          <span class="brand-text">Leaf & Loft</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="#/home" data-link data-nav="home">Home</a>
+          <a href="#/products" data-link data-nav="products">Products</a>
+          <a href="#/cart" class="cart-link" data-link data-nav="cart" aria-label="Cart">
+            <span class="cart-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 12.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+              </svg>
+            </span>
+            <span class="cart-count" id="cart-count">0</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page-body">
+      <div class="wrapper" id="app"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrapper">&copy; <span id="year"></span> Leaf & Loft. All rights reserved.</div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

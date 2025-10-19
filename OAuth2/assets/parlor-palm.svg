@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="palmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a2d" />
+      <stop offset="100%" stop-color="#0c2017" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="url(#palmBg)" />
+  <path d="M90 120c40 30 60 80 60 160" stroke="#8ef1bb" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M130 120c46 34 76 82 76 160" stroke="#6fdca5" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M170 120c48 36 92 90 92 160" stroke="#4fc589" stroke-width="10" stroke-linecap="round" fill="none" />
+  <circle cx="120" cy="120" r="20" fill="#203f30" />
+  <text x="24" y="66" fill="#e8fff2" font-family="'Inter', 'Segoe UI', sans-serif" font-weight="600" font-size="26">Parlor Palm</text>
+  <text x="24" y="102" fill="#a7d9bc" font-family="'Inter', 'Segoe UI', sans-serif" font-size="18">Tropical Indoor Classic</text>
+</svg>
